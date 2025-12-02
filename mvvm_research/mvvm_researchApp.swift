@@ -1,0 +1,17 @@
+//
+//  mvvm_researchApp.swift
+//  mvvm_research
+//
+//  Created by Rizki Ramadhan Wira Saputra on 02/12/25.
+//
+
+import SwiftUI
+
+@main
+struct mvvm_researchApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
